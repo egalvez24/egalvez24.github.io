@@ -104,9 +104,10 @@ table, th, td {
         padding: 5px;
 }
 
-table {
+.table-container {
+        min-width: 500px;
+        width: 100%;
         border-collapse: collapse;
-        width: auto;
 }
 
 th, td {
