@@ -285,14 +285,20 @@ div.question-container {
                 font-size: 15px;
         }
         .img2 {
+                display: block;
                 max-width: 100%;
+                width: 100%;
                 height: auto;
-                padding: 25px;
+                padding: 5px;
+                margin: auto;
         }
         .img3 {
+                display: block;
                 max-width: 100%;
+                width: 100%;
                 height: auto;
-                padding: 25px;
+                padding: 5px;
+                margin: auto;
         }
         p.keyset {
                 width: 95%;
