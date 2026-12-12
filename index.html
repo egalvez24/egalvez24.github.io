@@ -1,4 +1,5 @@
-<!--This is my homepage-->
+<!--This is my homepage with implemented settings for the website. The meta tag includes mobile friendly sizing and makes it accessible to anyone. Right under it,
+I have my one CSS stylesheet linked to add visual appealing styles to the user. As well as naming my title about what I researched about. -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,7 +12,8 @@
   <header>
     <h1>HTTP Research</h1>
   </header>
-  <!--Under here I implemented a navigational bar for the pages-->
+  <!--Under here I implemented a navigational bar for the pages. Each link allows the user to navigate through the website by linking pages that I have created.
+  This allows full accessablility to the user.-->
   <nav>
      <ul class="bar"> 
         <li><a href="index.html">Homepage</a></li>
@@ -23,8 +25,10 @@
         <li><a href="references.html">References and Sources</a></li>
     </ul>
  </nav>
-<!--Under here I have a flex layout that has three sections in flex-direction row-->
-<!--I also added an orderd list using roman numbers using css-->
+<!--Under here I have a flex layout that has three sections in flex-direction row using the flex-contianer class. This allows the screen to break sections into rows of
+information that lets the user read easily, left to right. I have the section as a child of row with monosapce font and styling that includes a border, border width 
+and radius. The section class can be found in my css page.-->
+<!--I also added an orderd list using roman numbers using css, it can be found under the ol class in my css style page-->
   <div class="flex-container">
    <section>
       <h2>Table of Contents</h2>
@@ -41,6 +45,8 @@
 
    <section>
       <h2>ABSTRACT OF HTTP</h2>
+      <!--I linked an image that I downloaded, then transferred it to my images folder. This adds visuals to my website and I used the img tag to link. In my
+      css page, I added certain styles to make the image fit within the section such as displaying it as a block and setting width and height to 70px.-->
       <img src="images/HTTP.png" alt="HTTP LOGO" class="img1">
       <p>HTTP (Hypertext Transfer Protocol) is a key foundation of the World Wide Web that paved way 
         for expansion of what we use today and for upcoming advancements.
@@ -61,6 +67,7 @@
    <section>
       <h2>Keyterms of HTTP</h2> 
          <ol id="anotherol">
+            <!--I used the strong tag to express importance on the keyterms.-->
             <li><strong>Header Compression</strong></li>
             <li><strong>Multiplexing</strong></li>
             <li><strong>APIs</strong></li>
@@ -76,7 +83,9 @@
       </p>
    </section>
  </div>
-<!--Under here I have created a footer flex container to make the footer layout and made it stick to the bottomg of the page-->
+<!--Under here I have created a footer flex container to make the footer layout and made it stick to the bottom of the page. I added padding and made the flex direction into
+a column. This is because since it's just a section of the class information, a row direction was not necessary. As instructed, I linked the class website
+to direct users to the main objective of this project -->
    <footer class="flex-container">
       <p>This is a class project for IT 3203.</p>
       <p>Here is the 
