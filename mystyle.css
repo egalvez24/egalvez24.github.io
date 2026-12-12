@@ -279,9 +279,9 @@ div.question-container {
                 gap: 15px;
         }
         section {
-                width: 100%;
+                width: 90%;
                 padding: 15px;
-                flex: 1 1 100%;
+                flex: 1 1 90%;
                 font-size: 15px;
         }
         .img2 {
