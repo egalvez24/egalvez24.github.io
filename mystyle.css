@@ -108,10 +108,16 @@ table, th, td {
         padding: 5px;
 }
 
-.table-container {
+.table-container table {
         min-width: 500px;
         width: 100%;
         border-collapse: collapse;
+}
+
+.table-container {
+        min-width: 100%;
+        width: 100%;
+        overflow-x: auto;
 }
 
 th, td {
@@ -127,17 +133,21 @@ tr:hover {
 /*Humble Beginnings CSS ends here. Versions of HTTP starts here */
 
 img.img2 {
+        display: block;
         margin: auto;
         width: 370px;
-        height: 250px;
-        padding: 75px;
+        max-width: 100%;
+        height: auto;
+        padding: 10px;
 }
 
 img.img3 {
+        display: block;
         margin: auto;
-        width: 350px;
-        height: 175px;
-        padding: 70px;
+        width: 370px;
+        max-width: 100%;
+        height: auto;
+        padding: 10px;
 }
 
 .h4 {
@@ -163,7 +173,8 @@ h2 {
 
 p.keyset {
         background-color: #e7e6e5;
-        width: 30%;
+        width: 90%;
+        max-width: 700px;
         padding: 20px;
         margin: auto;
         border-left-style: solid;
@@ -172,7 +183,8 @@ p.keyset {
 /*Key Concepts CSS ends here. About me starts here */
 
 p.aboutme {
-        width: 20%;
+        width: 90%;
+        max-width: 700px;
         padding: 5px;
         margin: auto;
 }
@@ -187,7 +199,8 @@ p.aboutme {
 /*About me CSS ends here. References and Sources starts here */
 
 p.refer {
-        width: 20%;
+        width: 90%;
+        max-width: 700px;
         padding: 5px;
         margin: auto;
         text-decoration-line: underline;
@@ -230,11 +243,15 @@ div.question-container {
 /*References and Sources CSS ends here. Media Queries begin under here */
 
 @media screen and (min-width: 768px) {
-        .flex-container {
+        div.flex-container {
                 width: 95%;
+                margin: 30px auto;
         }
         section {
                 flex: 1 1 45%;
+        }
+        nav ul.bar {
+                flex-wrap: wrap;
         }
 }
 
@@ -243,45 +260,65 @@ div.question-container {
                 padding: 18px;
                 text-align: center;
         }
+        header h1{
+                font-size: 24px;
+        }
         nav ul.bar {
                 flex-direction: column;
                 align-items: stretch;
+                gap: 0;
         }
-        .flex-container {
+        nav ul li a {
+                padding: 12px;
+                text-align: center;
+        }
+        div.flex-container {
                 width: 95%;
                 margin: 15px auto;
                 flex-direction: column;
+                gap: 15px;
         }
         section {
                 width: 100%;
                 padding: 15px;
+                flex: 1 1 100%;
+                font-size: 15px;
         }
         .img2 {
-                display: block;
-                width: 100%;
                 max-width: 100%;
                 height: auto;
-                margin: 15px auto;
+                padding: 5px;
         }
         .img3 {
-                width: 100%;
                 max-width: 100%;
-                display: block;
                 height: auto;
-                margin: 15px auto;
+                padding: 5px;
+        }
+        p.keyset {
+                width: 95%;
+                padding: 10px;
+        }
+        p.aboutme {
+                width: 95%;
+                padding: 10px;
+        }
+        p.refer {
+                width: 95%;
+                padding: 10px;
         }
         .table-container {
                 max-width: 100%;
                 overflow-x: auto;
         }
 
-        table {
+        .table-container table {
                 min-width: 500px;
         }
         footer.flex-container {
                 flex-direction: column;
                 width: 100%;
                 gap: 5px;
-                text-align: center;
+                padding: 15px;
+                margin-top: auto;
         }
 }
