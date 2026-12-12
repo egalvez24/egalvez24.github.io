@@ -225,7 +225,7 @@ div.question-container {
 
 /*References and Sources CSS ends here. Media Queries begin under here */
 
-@media (min-width: 768px) {
+@media screen and (min-width: 768px) {
         .flex-container {
                 width: 95%;
         }
@@ -234,7 +234,7 @@ div.question-container {
         }
 }
 
-@media (max-width: 767px) {
+@media screen and (max-width: 767px) {
         header {
                 padding: 18px;
         }
