@@ -251,4 +251,11 @@ div.question-container {
                 width: 100%;
                 padding: 15px;
         }
+        .img2 {
+                width: 100%;
+                height: auto;
+        }
+        .table-container {
+                overflow-x: auto;
+        }
 }
