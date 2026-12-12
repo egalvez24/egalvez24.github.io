@@ -6,6 +6,10 @@ body {
         min-height: 100vh;
 }
 
+* {
+        box-sizing: border-box;
+}
+
 header {
         box-sizing: border-box;
         background-color: rgb(179, 170, 143);
@@ -237,6 +241,7 @@ div.question-container {
 @media screen and (max-width: 767px) {
         header {
                 padding: 18px;
+                text-align: center;
         }
         nav ul.bar {
                 flex-direction: column;
@@ -248,22 +253,34 @@ div.question-container {
                 flex-direction: column;
         }
         section {
-                width: 50%;
+                width: 100%;
                 padding: 15px;
         }
         .img2 {
+                display: block;
                 width: 100%;
+                max-width: 100%;
                 height: auto;
+                margin: 15px auto;
         }
         .img3 {
                 width: 100%;
+                max-width: 100%;
+                display: block;
                 height: auto;
+                margin: 15px auto;
         }
         .table-container {
+                max-width: 100%;
                 overflow-x: auto;
+        }
+
+        table {
+                min-width: 500px;
         }
         footer.flex-container {
                 flex-direction: column;
                 gap: 5px;
+                text-align: center;
         }
 }
