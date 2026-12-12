@@ -255,7 +255,15 @@ div.question-container {
                 width: 100%;
                 height: auto;
         }
+        .img3 {
+                width: 100%;
+                height: auto;
+        }
         .table-container {
                 overflow-x: auto;
+        }
+        footer.flex-container {
+                flex-direction: column;
+                gap: 5px;
         }
 }
