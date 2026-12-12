@@ -27,10 +27,19 @@
    <section>
       <h2>HTTP 1.1</h2>
       <p>
+        Despite the success of launching HTTP 1.0, it also had some limitation flaws. Since the web was rapidly growing in popularity, 
+        it couldn't handle the growth of clients. This version of HTTP had more growth in web servers, however, the fact that each request could be handled one at a time, 
+        it limited the response time and caching.
+      </p>
+      <p>
         In 1997, after numerous flaws appearing in HTTP 1.0, 
         the World Wide Web was introduced with HTTP 1.1. Now an official 
         IETF Internet standard, it was defined in RFC 2068. The wait is 
         finally over, and HTTP swept its past predecessors.
+      </p>
+      <p>
+        This version of HTTP was a pioneer to what we use today. It brought new and improved functionality that made it universal for everyone to use. 
+        Especially with the rise of technological advancements in the late 1990s.
       </p>
 <!--Under here I added a hr tag to break the page into sections of information, while styling the hr with css-->
 <hr>
@@ -39,20 +48,25 @@
          <b>HTTP 1.1 is still used to this day</b> despite being an old version 
          of today's web interface. It patched up protocol failures from its 
          past versions and introduced optimized key elements like <i>keepalive</i> 
-         connections. A way to reduce latency of a HTTP request.
+         connections. A way to reduce latency of a HTTP request. The basis of this approach was to allow the client create another request without having to end the 
+         connection. This can be overridden by Connection Close.
       </p>
       <p>
          <strong>Reuqest Piplining</strong> was an effective way to keepalive
          connections. This element introduced the idea of a client having 
          the ability to send multiple request to the server without having 
-         to wait for the first request
+         to wait for the first request. . Allowing a response in no order. However, if the server was responding slow, the other requested HTTP will be blocked 
+         behind the first one.
       </p>
 <hr>
       <h4>Extended Features</h4>      
          <ol class="ol">
                   <li><strong>Better Caching and Proxying Support</strong></li>
+                     <p>Faster replies to the client while reducing loads on servers. Alongside with enhancing security and saving transfer bandwidths.</p>
                   <li><strong>Chunked Transfer Encoding</strong></li>
+                     <p>Introduced smaller chuck responses rather than the entire response to generate. Typically enhanced and made quicker of large data.</p>
                   <li><strong>Security</strong></li>
+                     <p>Defined authentications methods and overall, a better secure connection than HTTP 1.0. Making it more “secure” for clients.</p>
          </ol> 
    <img src="images/HTTP1.1.png" alt="HTTP 1.1 Example" class="img2">
    </section>
@@ -64,6 +78,18 @@
          Meeting expectations to the growing web. Offering faster rates and 
          data transfer responses. There are multiple ways HTTP/2 was faster, 
          through prioritizing content during the loading phase.
+      </p>
+      <p>
+         An example of HTTP/2 having been optimized than its previous version (HTTP 1.1) was the adaption of multiplexing. 
+         The practice behind this new implementation involves the client requesting information and the web server responding with multiple streams of data all 
+         at once to the client. Instead of sending data on by one like. A unique feature is the involvement of developers assigning each data stream as weighted value. 
+         These unique weighted values tell which data to render first.
+      </p>
+      <p>
+         Compared to its past version, HTTP 1.1, it could only send one block of data one after the other. In addition, if that block of information was blocked, 
+         the others behind it would be blocked as well. However, with HTTP/2, one TCP connection line sends multiple data streams all at once. 
+         This is by splitting information up into binary messages and numbering them for the client to tell which information was which. 
+         HTTP 1.1 used text format. HTTP/2 used binary format. This resulted in quicker responses creating a flow-control, divided structure
       </p>
 <hr>
       <h3 class="h4">Features</h3>
