@@ -227,7 +227,7 @@ div.question-container {
 
 @media (min-width: 768px) {
         .flex-container {
-                width: 90%;
+                width: 95%;
         }
         section {
                 flex: 1 1 45%;
