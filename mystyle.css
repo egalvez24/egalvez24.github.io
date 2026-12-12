@@ -221,3 +221,18 @@ div.question-container {
         border-width: 5px 5px;
         padding: 2px;
 }
+
+/*References and Sources CSS ends here. Media Queries begin under here */
+
+@media (min-width: 768px) {
+        section {
+                flex-direction: column;
+        }
+}
+
+@media (min-width: 1024px) {
+        section {
+                max-width: 1200px;
+                margin: 0 auto;
+        }
+}
